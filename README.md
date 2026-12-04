@@ -75,7 +75,7 @@ Ansible takes the lead for **Configuration Management & Automation**. Working on
 1. **[Terraform](https://developer.hashicorp.com/terraform/install)** `1.17.2 (latest)` installed on your local workstation.
 2. **AWS CLI** configured with your AWS profile.
 3. **AWS EC2 Key Pair:**
-   * your `Key Pair` registered in AWS EC2 (`ca-central-1 region`).
+   * your `Key Pair` registered in AWS EC2 (`your key pair in your region`).
    * The private key stored locally at `~/.ssh/`.
 
 ---
@@ -110,6 +110,12 @@ Verify that the `k8s-master`, `k8s-worker-1`, and `k8s-worker-2` instances are u
 Ensure the custom VPC `k8s-kubeadm-vpc` is created with its corresponding public and private subnets.
 
 ![AWS Deployed VPC](/docs/images/VPC.png) 
+
+---
+
+## 🔍 Ansible Configuration Result 
+
+![Ansible Result Check](/docs/images/Ansible.png)
 
 ---
 
