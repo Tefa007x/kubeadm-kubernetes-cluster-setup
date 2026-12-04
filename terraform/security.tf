@@ -17,8 +17,15 @@ resource "aws_security_group" "k8s_sg" {
   }
 
 
-
+  ingress {
+    description = "Allow all TCP traffic for HTTP & NodePort"
+    from_port   = 0
+    to_port     = 65535
+    protocol    = "tcp"
+    cidr_blocks = [var.my_cidr_ip]
+  }
   
+
   ingress {
     description = "Allow all traffic between cluster nodes (API Server, etcd, kubelet, Cilium)"
     from_port = 0
@@ -28,7 +35,7 @@ resource "aws_security_group" "k8s_sg" {
     self      = true
   }
 
-  
+
   egress {
     description = "Allow all outbound traffic"
     from_port   = 0

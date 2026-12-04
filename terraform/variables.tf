@@ -1,7 +1,6 @@
 variable "aws_region" {
   description = "The AWS region"
   type        = string
-  default     = "ca-central-1"
 }
 
 variable "aws_profile" {
@@ -41,7 +40,6 @@ variable "my_cidr_ip" {
 variable "my_key_pair" {
     description = "The name of the key pair to use for SSH access"
     type        = string
-    default     = "EC2-key"
 }
 
 variable "instance_type" {
